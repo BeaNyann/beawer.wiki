@@ -31,5 +31,35 @@ Se deben seleccionar las siguientes opciones:
 * NDK
 Al presionar Ok estas se descargarán e instalarán
 
+Si se posee Windows 7, 8 o 10 no tendrán problemas con las configuraciones, si tienen Windows 11, deben asegurarse de que el toggle "Memory integrity" del menú de configuración "Core Isolation" esté apagado.
+
+El siguiente paso es crear una "debug.keystore". Android necesita una _debug keystore_ para instalar y distribuir las APKs en los dispositivos. Para crear una de estas llaves se debe ejecutar el siguiente comando 
+
+_keytool-keyalgRSA-genkeypair-aliasandroiddebugkey-keypassandroid-keystoredebug.keystore-storepassandroid-dname"CN=Android Debug,O=Android,C=US"-validity9999-deststoretypepkcs12_
+
+Este comando va a crear un archivo debug.keystore, guarden la ubicación en donde quedó este archivo ya que será necesario para el siguiente paso.
+
+Ahora deben abrir godot en el proyecto que deseen utilizar para VR (o creen uno si no tenían uno ya creado) y en las opciones que se encuentran en la parte superior del editor ingresan a _Editor -> Editor Settings_
+![Imagen sin título](https://user-images.githubusercontent.com/53621825/202116960-ba9c67fe-64bb-4143-8847-90f3cbae8b62.png)
+
+Una vez en esa configuración al final de las subcarpetas, hay una que se llama "Export"
+
+![Imagen sin título2](https://user-images.githubusercontent.com/53621825/202117338-91913ff0-72fa-48b0-ab12-058a696953d9.png)
+
+En esta se deben rellenar los campos de Android Sdk Path y de Debug Keystore con los path respectivos. El path del Sdk se puede obtener desde el Sdk Manager dentro de Android Studio 
+
+Yap
+
+Teniendo esto listo es hora de setear el visor para poder ser usado en desarrollo (y no unicamente para ejecutar aplicaciones ya establecidas)
+
+Para hacer esto se puede seguir la documentación oficial de Oculus que se encuentra [acá](https://developer.oculus.com/documentation/native/android/mobile-device-setup/ )
+
+Si todo está seteado correctamente, al conectar el visor, debería aparecer un icono de Android en la esquina superior derecha de Godot
+
+![Imagen sin título3](https://user-images.githubusercontent.com/53621825/202119223-98941cc6-4fa4-4836-9253-10e129a7584e.png)
+
+Al hacer clic en ese icono se buildeará la apk, se instalará en el visor y se ejecutará. 
+
+
 
 
