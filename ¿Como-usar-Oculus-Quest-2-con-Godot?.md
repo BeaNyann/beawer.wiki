@@ -16,6 +16,20 @@ Para setear Godot para poder exportar a android se debe instalar openjdk 11
 eso se puede hacer con _winget install Azul.Zulu.11.JDK_
 
 También se debe descargar android sdk, este viene en android studio, el que debe ser versión 4.1 o más, se puede descargar en [este link](https://developer.android.com/studio) 
-![studio64_ny9Pbb31tu](https://user-images.githubusercontent.com/53621825/202103178-89277916-edba-4259-9ff8-00d633887543.png)
+
+Una vez instalado android studio, en la ventana de inicio debemos hacer clic en el desplegable "More Actions" y presionar la opción que dice "Sdk Manager" tal como se ve en la siguiente imagen:
 ![studio64_Y6mXXGqcET](https://user-images.githubusercontent.com/53621825/202103183-9a3c09e9-8862-4afe-980a-d0349f8f8456.png)
+
+Luego dentro del Sdk Manager, en el panel "SDK Tools":
+![studio64_ny9Pbb31tu](https://user-images.githubusercontent.com/53621825/202103178-89277916-edba-4259-9ff8-00d633887543.png)
+
+Se deben seleccionar las siguientes opciones:
+* Android SDK Platform-Tools
+* Android SDK Build-Tools
+* Android SDK Command-line Tools (latest)
+* Cmake
+* NDK
+Al presionar Ok estas se descargarán e instalarán
+
+
 
