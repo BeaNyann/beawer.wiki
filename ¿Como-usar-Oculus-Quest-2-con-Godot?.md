@@ -12,4 +12,10 @@ El primer paso es descargar godot 3.3, esto se puede hacer en [este link](https:
 
 Los visores Oculus son básicamente un dispositivo android, por lo que se debe configurar Godot para desarrollo en android, para esto se deben instalar _adb_ y _jarsinger_ en el ambiente de Godot
 
-Para setear Godot para poder exportar a android se debe 
+Para setear Godot para poder exportar a android se debe instalar openjdk 11
+eso se puede hacer con _winget install Azul.Zulu.11.JDK_
+
+También se debe descargar android sdk, este viene en android studio, el que debe ser versión 4.1 o más, se puede descargar en [este link](https://developer.android.com/studio) 
+![studio64_ny9Pbb31tu](https://user-images.githubusercontent.com/53621825/202103178-89277916-edba-4259-9ff8-00d633887543.png)
+![studio64_Y6mXXGqcET](https://user-images.githubusercontent.com/53621825/202103183-9a3c09e9-8862-4afe-980a-d0349f8f8456.png)
+
