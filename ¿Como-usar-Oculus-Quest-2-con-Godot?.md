@@ -48,6 +48,13 @@ Una vez en esa configuración al final de las subcarpetas, hay una que se llama 
 
 En esta se deben rellenar los campos de Android Sdk Path y de Debug Keystore con los path respectivos. El path del Sdk se puede obtener desde el Sdk Manager dentro de Android Studio 
 
+Luego en _Proyecto -> Exportar_ hay que cliquear en crear nuevo, seleccionar que sea android y ponerle un nombre, en mi caso le puse oculus:
+![godot windows tools 64_OBAvJ4bvTi](https://user-images.githubusercontent.com/53621825/202120571-2e16ef82-f476-473c-80d0-05d580056760.png)
+
+Al crearlo a la derecha aparecen una serie de opciones que se pueden rellenar, las que son importantes son
+* Setear en XR Features el XR mode en Oculus mobile vr
+* Setear los "Degrees of freedom" en "3DOF and 6DOF"
+
 Yap
 
 Teniendo esto listo es hora de setear el visor para poder ser usado en desarrollo (y no unicamente para ejecutar aplicaciones ya establecidas)
@@ -59,6 +66,7 @@ Si todo está seteado correctamente, al conectar el visor, debería aparecer un 
 ![Imagen sin título3](https://user-images.githubusercontent.com/53621825/202119223-98941cc6-4fa4-4836-9253-10e129a7584e.png)
 
 Al hacer clic en ese icono se buildeará la apk, se instalará en el visor y se ejecutará. 
+
 
 
 
