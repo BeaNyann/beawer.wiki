@@ -10,4 +10,6 @@ El toolkit que permite utilizar godot con Oculus Quest se encuentra actualizado 
 
 El primer paso es descargar godot 3.3, esto se puede hacer en [este link](https://downloads.tuxfamily.org/godotengine/3.3/)
 
-Los visores Oculus son básicamente un dispositivo android, por lo que se debe configurar Godot 
+Los visores Oculus son básicamente un dispositivo android, por lo que se debe configurar Godot para desarrollo en android, para esto se deben instalar _adb_ y _jarsinger_ en el ambiente de Godot
+
+Para setear Godot para poder exportar a android se debe 
