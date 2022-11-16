@@ -31,6 +31,8 @@ Se deben seleccionar las siguientes opciones:
 * NDK
 Al presionar Ok estas se descargarán e instalarán
 
+En el panel "SDK Platforms" (a la izquierda del de "SDK Tools" se debe elegir alguno de los dispositivos android que estan disponibles
+
 Si se posee Windows 7, 8 o 10 no tendrán problemas con las configuraciones, si tienen Windows 11, deben asegurarse de que el toggle "Memory integrity" del menú de configuración "Core Isolation" esté apagado.
 
 El siguiente paso es crear una "debug.keystore". Android necesita una _debug keystore_ para instalar y distribuir las APKs en los dispositivos. Para crear una de estas llaves se debe ejecutar el siguiente comando 
@@ -54,6 +56,10 @@ Luego en _Proyecto -> Exportar_ hay que cliquear en crear nuevo, seleccionar que
 Al crearlo a la derecha aparecen una serie de opciones que se pueden rellenar, las que son importantes son
 * Setear en XR Features el XR mode en Oculus mobile vr
 * Setear los "Degrees of freedom" en "3DOF and 6DOF"
+![Imagen sin título5](https://user-images.githubusercontent.com/53621825/202125069-a81750db-402e-4966-bd43-4ca9e2b2411d.png)
+![Imagen sin título4](https://user-images.githubusercontent.com/53621825/202125071-91102861-d236-47d2-9bf0-d6dec70d7c3f.png)
+En caso de que el editor reclame que no posee alguna de las dos arquitecturas hay que desmarcar su toggle en el menu de exportación en donde nos encontramos ahora
+
 
 Yap
 
