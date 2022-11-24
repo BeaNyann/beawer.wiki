@@ -56,9 +56,11 @@ Luego en _Proyecto -> Exportar_ hay que cliquear en crear nuevo, seleccionar que
 Al crearlo a la derecha aparecen una serie de opciones que se pueden rellenar, las que son importantes son
 * Setear en XR Features el XR mode en Oculus mobile vr
 * Setear los "Degrees of freedom" en "3DOF and 6DOF"
-![Imagen sin título5](https://user-images.githubusercontent.com/53621825/202125069-a81750db-402e-4966-bd43-4ca9e2b2411d.png)
 ![Imagen sin título4](https://user-images.githubusercontent.com/53621825/202125071-91102861-d236-47d2-9bf0-d6dec70d7c3f.png)
+
 En caso de que el editor reclame que no posee alguna de las dos arquitecturas hay que desmarcar su toggle en el menu de exportación en donde nos encontramos ahora
+
+![Imagen sin título5](https://user-images.githubusercontent.com/53621825/202125069-a81750db-402e-4966-bd43-4ca9e2b2411d.png)
 
 Yap
 
@@ -72,7 +74,10 @@ Si todo está seteado correctamente, al conectar el visor, debería aparecer un 
 
 Al hacer clic en ese icono se buildeará la apk, se instalará en el visor y se ejecutará. 
 
+no creo realmente que lo que viene quede bien aquí, TODO: reordenar
 
+# Oculus Quest Toolkit
 
+Para utilizar el toolkit el primer paso es clonar el repositorio: [https://github.com/NeoSpark314/godot_oculus_quest_toolkit](https://github.com/NeoSpark314/godot_oculus_quest_toolkit)
 
-
+En el repositorio se encuentra tanto el toolkit en si como distintas escenas demostrativas que pueden servir de guía
