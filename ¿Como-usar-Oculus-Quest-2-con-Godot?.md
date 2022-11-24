@@ -60,7 +60,6 @@ Al crearlo a la derecha aparecen una serie de opciones que se pueden rellenar, l
 ![Imagen sin título4](https://user-images.githubusercontent.com/53621825/202125071-91102861-d236-47d2-9bf0-d6dec70d7c3f.png)
 En caso de que el editor reclame que no posee alguna de las dos arquitecturas hay que desmarcar su toggle en el menu de exportación en donde nos encontramos ahora
 
-
 Yap
 
 Teniendo esto listo es hora de setear el visor para poder ser usado en desarrollo (y no unicamente para ejecutar aplicaciones ya establecidas)
