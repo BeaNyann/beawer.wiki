@@ -76,8 +76,38 @@ Al hacer clic en ese icono se buildeará la apk, se instalará en el visor y se 
 
 no creo realmente que lo que viene quede bien aquí, TODO: reordenar
 
+
+
+
 # Oculus Quest Toolkit
 
 Para utilizar el toolkit el primer paso es clonar el repositorio: [https://github.com/NeoSpark314/godot_oculus_quest_toolkit](https://github.com/NeoSpark314/godot_oculus_quest_toolkit)
 
 En el repositorio se encuentra tanto el toolkit en si como distintas escenas demostrativas que pueden servir de guía
+
+# Compilando godot
+
+Para compilar godot se necesita:
+- Python 3.5 o más
+- Scons 3.0 o más ([https://scons.org/pages/download.html](https://scons.org/pages/download.html), luego de descargar scons hay que ubicarse en el directorio en donde se encuentre y hacer _python setup.py install_
+
+Se deben setear distintas variables de entorno 
+ANDROID_SDK_ROOT en la carpeta donde se encuente el android sdk
+ANDROID_HOME en la carpeta donde se encuentre el android sdk
+ANDROID_NDK_ROOT en la carpeta donde se encuentre el android ndk
+ANDROID_NDK_HOME en la carpeta donde se encuentre el android ndk
+
+Alguno de estos paths permite que scons reconozca android como una opción valida para compilar, si no se poseen estas variables de entorno se podrá compilar godot unicamente para windows, por lo que no se podría ejecutar el programa en el visor de VR
+
+Luego se debe ir al path del sdk y ejecutar:
+
+_.\sdkmanager --licenses_
+
+Esto es para aceptar las licencias necesarias para trabajar con dispositivos android
+
+Despues en la misma ubicación ejecutar:
+
+_.\sdkmanager "platform-tools" "build-tools;30.0.3" "platforms;android-29" "cmdline-tools;latest" "cmake;3.10.2.4988404"
+
+
+
