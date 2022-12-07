@@ -109,6 +109,34 @@ Despues en la misma ubicación ejecutar:
 
 _.\sdkmanager "platform-tools" "build-tools;30.0.3" "platforms;android-29" "cmdline-tools;latest" "cmake;3.10.2.4988404"
 
+Luego en la carpeta donde se posee el código fuente de godot hacer:
+
+_scons platform=android target=template_release android_arch=armv7_
+_scons platform=android target=template_release android_arch=arm64v8_
+_scons platform=android target=template_debug android_arch=armv7_
+_scons platform=android target=template_debug android_arch=arm64v8_
+_cd platform/android/java_
+
+_.\gradlew generateGodotTemplates_
+
+esto para generar los templates de exportación de godot, luego si se desea remover estos templates hay que hacer
+
+_.\gradlew cleanGodotTemplates_
+
+Para compilar el editor para correrlo con Windows sería simplemente:
+
+_scons platform=windows_
+
+Para poder ejecutar este ultimo comando se necesita tener algun compilador de c++ instalado en el computador, si no se posee uno la manera más simple de adquirir uno y que se seteen automaticamente las variables de entorno y esas cosas, es descargar visual studio, este se va a encargar de hacer todo al instalarse (hay que seleccionar las opciones que dicen c++ al momento de descargarlo)
+
+Tanto el ejecutable para windows como las apk para android se encontrarán en la carpeta bin dentro de la carpeta donde se posee godot
+
+Para compilar con modulos personalizados se debe agregar el parametro "modules" luego de scons 
+con el siguiente formato
+
+_custom_modules="../modules,/abs/path/to/modules,~/src/godot_modules"_
+
+Y eso :) 
 
 
 
